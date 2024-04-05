@@ -1,0 +1,102 @@
+* To Do List
+
+#+END_QUOTE
+*Submitted by* *Arman Cantonjos*
+
+#+END_QUOTE
+*Contact Information:* *1007-21@itmlyceumalabang.onmicrosoft.com*
+
+#+END_QUOTE
+
+#+END_QUOTE
+ *Date: 4/5/2024*
+
+#+END_QUOTE
+* Introduction
+To be an efficient and convenient solution for staying on top of your tasks and boosting productivity. With its adaptable features, cross-platform accessibility, and user-friendly interface, this system is designed to assist individuals and teams in maintaining focus and organization during our fast-paced lifestyles. Whether you're a working professional, a student with multiple assignments, or a household manager organizing numerous responsibilities, this system has all the necessary resources to help you succeed. 
+
+#+END_QUOTE
+
+* Current process analysis
+
+*Adding Tasks:*
+
+•Click on the "Add Task" button or icon to initiate task addition. 
+
+•Enter the task details in the designated input field. 
+
+•Press the "Enter" key or click on the "Add" button to confirm the addition of the task to your list. 
+
+*Deleting Completed Tasks:*
+
+•Once you've completed a task, mark it as done by checking the Complete button next to it. 
+
+•To remove completed tasks, find the "Delete Completed" button within the interface. 
+
+•Click on the "Delete Completed" button to clear all completed tasks from your list. 
+
+*Manipulating Tasks:*
+
+•Setting Categories: Choose an appropriate category from the dropdown menu provided. 
+
+•Setting Time: Specify the time for the task by either selecting from a time picker. 
+
+•Adding Descriptions: Enter any additional details or descriptions related to the task in the designated input field. 
+
+* Proposed improvement
+
+•there is now a time picker you can just click the month/day/year instead of typing it.
+
+•instead of selecting complete and open there's only one option the status open only.
+
+* Benefits & impact
+
+•Keeps tasks, deadlines, and priorities in one place.
+
+•Helps users manage workload efficiently.
+
+•Enables teams to work together effectively.
+
+•Accessible from any device with internet.
+
+•Allows users to mark tasks complete and track progress.
+
+•Helps allocate time for tasks effectively.
+
+•Reduces stress by providing structure and control.
+
+#+END_QUOTE
+* Project plan & timeline
+
+a.) Day 1:
+
+•Define objectives, gather user needs.
+
+•Create UI, finalize design.
+
+b.) Day 2:
+
+•Build front-end. 
+
+•Implement back-end functionality.
+
+c.) Day 3:
+
+•Conduct comprehensive testing, fix bugs.
+
+•Prepare for deployment, launch website.
+
+* Evaluation & risk ASSESSMENT
+
+*Technical Challenges:* Possible difficulties in building complex features.
+
+*Solution:* Test thoroughly during development, seek expert help if needed.
+
+*User Adoption:* Risk of low user interest or awareness.
+
+*Solution:* Make the website user-friendly, promote it actively.
+
+#+END_QUOTE
+* Conclusion
+In conclusion, the to-do list is a crucial tool in daily life, enhancing efficiency and productivity by organizing tasks, deadlines, and priorities. It provides a structured framework, empowering individuals to navigate responsibilities with clarity and purpose, ultimately leading to greater efficiency and fulfillment in personal and professional lives.
+
